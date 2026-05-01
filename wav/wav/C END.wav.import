@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cersmm3gm5svq"
+path="res://.godot/imported/C END.wav-ac50dde08ae7597bb93d395a85183c4f.sample"
+
+[deps]
+
+source_file="res://wav/wav/C END.wav"
+dest_files=["res://.godot/imported/C END.wav-ac50dde08ae7597bb93d395a85183c4f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
