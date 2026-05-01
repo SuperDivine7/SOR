@@ -246,6 +246,7 @@ text = "Volume: 100%
 [node name="PlayMelody" type="Button" parent="VBoxContainer" unique_id=1999255529]
 layout_mode = 2
 text = "Play Melody
+'Super Shy' - NewJeans
 "
 
 [node name="ADSR" parent="." unique_id=1482118921 instance=ExtResource("2_1bvp3")]
