@@ -3,6 +3,8 @@
 ## Link to Demo on YouTube!
 https://youtu.be/SrX7ri7CmhU
 
+[![Watch Demo](https://img.youtube.com/vi/SrX7ri7CmhU/0.jpg)](https://youtu.be/SrX7ri7CmhU)
+
 ## Features Included
 - Xylophone Notes
 - 4 set Drum Pad
